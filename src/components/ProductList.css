@@ -1,0 +1,19 @@
+.list-section h2 { font-size: 1.2rem; color: #1e293b; margin-bottom: 16px; }
+.loading, .empty { background: var(--card); border-radius: var(--radius); padding: 48px; text-align: center; color: var(--muted); box-shadow: var(--shadow); }
+.products-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 20px; }
+.product-card { background: var(--card); border-radius: var(--radius); box-shadow: var(--shadow); padding: 20px; border: 1px solid var(--border); transition: transform 0.2s, box-shadow 0.2s; }
+.product-card:hover { transform: translateY(-2px); box-shadow: 0 4px 16px rgba(0,0,0,0.12); }
+.card-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px; }
+.supplier-tag { font-size: 0.78rem; font-weight: 700; color: #6d28d9; background: #ede9fe; padding: 3px 10px; border-radius: 20px; }
+.card-actions { display: flex; gap: 8px; }
+.btn-edit, .btn-delete { padding: 5px 12px; border: none; border-radius: 6px; font-size: 0.8rem; font-weight: 600; cursor: pointer; }
+.btn-edit { background: #ede9fe; color: #6d28d9; }
+.btn-edit:hover { background: #ddd6fe; }
+.btn-delete { background: #fee2e2; color: var(--danger); }
+.btn-delete:hover { background: #fecaca; }
+.product-card h3 { font-size: 1.05rem; font-weight: 700; color: #1e293b; margin-bottom: 8px; }
+.desc { font-size: 0.88rem; color: var(--muted); line-height: 1.5; margin-bottom: 14px; }
+.card-footer { display: flex; justify-content: space-between; margin-bottom: 8px; }
+.price { font-size: 1.1rem; font-weight: 700; color: var(--success); }
+.qty { font-size: 0.85rem; color: var(--muted); background: #f1f5f9; padding: 3px 10px; border-radius: 12px; }
+.date { font-size: 0.78rem; color: #9ca3af; border-top: 1px solid var(--border); padding-top: 8px; }
